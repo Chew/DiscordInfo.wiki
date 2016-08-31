@@ -3,6 +3,9 @@
 ### Q: Where can I download ChewPack?
 A: You can download the pack here: http://bit.ly/ChewPack
 
+### Q: Where can I download ChewOres?
+A: You can download the mod here: http://bit.ly/ChewOres
+
 ### Q: How often does the Pack update?
 A: no less than once a month. Usually way more. 
 
@@ -12,8 +15,8 @@ A: Since the server isn't popular, usually the same day.
 ### Q: Where can I suggest things?
 A: In the #feedback channel!
 
-### Q: Why will no one answer me in #general?
-A: #general is a bowl of screaming goldfish. If you want help, etc, go to the channels at left.
+### Q: Why will no one answer me in #discussions?
+A: #discussions is a bowl of screaming goldfish. If you want help, etc, go to the channels at left.
 
 ### Q: Where is the music bot?
 A: It should be in the Music Room. If it isn't, just queue a song.
@@ -23,9 +26,6 @@ A: Simply follow this helpful guide here: http://chcra.site/DiscordMusic
 
 ### Q: Whats the Minecraft Server IP?
 A: It is play.chewcraft.me
-
-### Q: How do I reserve a room.
-A: Ping Chew [ONCE] in #feedback and tell me who you need to be whitelisted and I will add all of you to it.
 
 ### Q: Where's @Nadeko?
 A: If not online please contact Chew in #feedback immediately.
