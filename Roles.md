@@ -14,7 +14,7 @@ Discord Staff - Basic Discord Staff Members, help moderate the entire server, go
 
 Bots - Server bots.
 
-Donator - Donate and you will get this role! 
+Donator - Donate and you will get this role! (NEW! Support me on [Patreon](http://patreon.com/ChewLeKitten) and get the donator role immediately!
 
 Ascended - An "upper classman" role, given to people who I (Chew) personally know and trust.
 
