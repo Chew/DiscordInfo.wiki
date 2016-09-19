@@ -1,20 +1,20 @@
-1) Beam Moderators and Discord Staff are discord staff. Ask them for help (they should know what to do). Follow everything they say, if you have an objection, please tell Chew via PM.
+1) Ask Support Staff for help (they should know what to do).
 
-2) Bots have purple names, you do not need to bother with them, but if you do, please don't abuse them!
+2) Respect Discord Staff, they are there to make the discord a fun and safe place to hang out!
 
-3) Before you ask anything in #feedback, please check [FAQ](https://github.com/Chewsterchew/Discord/wiki/FAQ) and #information before you do so, it will not only save your time, but ours too!
+3) Don't abuse bots! (They have purple tags)
 
-4) No bad language, please don't. This goes for usernames too. AND SONGS!
+4) Before you ask anything in #feedback, please check [FAQ](https://github.com/Chewsterchew/Discord/wiki/FAQ) and #information before you do so, it will not only save your time, but ours too!
 
-5) Do not advertise, advertising is a cheap way to get to the top, please don't do so on this server! This goes for discord links as well as YouTube links.
+5) No swearing! This goes for usernames and songs as well.
 
-6) Feel free to idle all you want! You do not need to participate in chatting or talking at all! It will help us out a lot!
+6) Do not advertise, advertising is a cheap way to get to the top, please don't do so on this server! This goes for discord links as well as YouTube links.
 
-7) Do not bring bots in without permission. Please ask first, I may even slap that bot role on it.
+7) Do not bring bots in without permission. Please ask first, I may even add that bot role on it.
 
 8) Do NOT ask to be a staff member on the discord! We will instantly decline and we won't be happy with you!
 
-9) Do not pretend to be people you aren't! It confuses me 😦
+9) Do not impersonate anyone!
 
 10) Keep all music related things in the music room only. It prevents a lot of spam, trust me.
 
@@ -24,8 +24,8 @@
 
 13) Do not mention @everyone for no reason. That's why it's disabled.
 
-14) Skipping a song in music channel is not allowed, unless otherwise stated by song queuer
+14) Skipping a song in music channel is not allowed.
 
 15) When you change your nickname, you agree to these terms: 
-a) I am able to remove your nickname and remove your permissions to change them at any time.
-b) They must be family-friendly.
+- a) I am able to remove your nickname and remove your permissions to change them at any time.
+- b) They must be family-friendly.
