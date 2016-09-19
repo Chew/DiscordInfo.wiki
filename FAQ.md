@@ -6,8 +6,8 @@ A: You can download the pack here: http://bit.ly/ChewPack
 ### Q: Where can I download ChewOres?
 A: You can download the mod here: http://bit.ly/ChewOres
 
-### Q: How often does the Pack update?
-A: no less than once a month. Usually way more. 
+### Q: How often does the Pack/Mod update?
+A: Whenever I find time to work on it.
 
 ### Q: When will my bug/question be responded too? 
 A: Since the server isn't popular, usually the same day.
@@ -31,7 +31,7 @@ A: It is play.chewcraft.me
 A: If not online please contact Chew in #feedback immediately.
 
 ### Q: How do I get a beam follower role?
-A: Very simple! Simply click this link https://beam.pro/me/account/settings and log into discord with beam. You will get the role instantly.
+A: Unfortunately you cannot at the moment!
 
 ### Q: How do I follow you on beam?
 A: Simple! Make a beam account and follow me here: http://beam.pro/Chew
